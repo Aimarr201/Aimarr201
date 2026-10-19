@@ -1,5 +1,9 @@
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=ffffff&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi)](https://github.com/Aimarr201)
+<!-- Versión para Modo Oscuro (Texto blanco) -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=FFFFFF&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi#gh-dark-mode-only)](https://github.com/Aimarr201)
+
+<!-- Versión para Modo Claro (Texto negro) -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=1f2328&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi#gh-light-mode-only)](https://github.com/Aimarr201)
 
 
 
