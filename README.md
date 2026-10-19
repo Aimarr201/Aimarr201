@@ -1,10 +1,14 @@
 
-<!-- Versión para Modo Oscuro (Texto blanco) -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=FFFFFF&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi#gh-dark-mode-only)](https://github.com/Aimarr201)
-
-<!-- Versión para Modo Claro (Texto negro) -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=1f2328&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi#gh-light-mode-only)](https://github.com/Aimarr201)
-
+<a href="https://github.com/Aimarr201">
+  <picture>
+    <!-- Modo Oscuro: Texto Blanco -->
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=FFFFFF&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi">
+    <!-- Modo Claro: Texto Oscuro -->
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=1f2328&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi">
+    <!-- Imagen por defecto si el navegador no soporta picture -->
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=+JetBrains+Mono+&weight=300&size=24&pause=2000&color=1f2328&vCenter=true&random=true&width=435&height=30&lines=Aimar;Aimar+Mendibil+Ayo;Aimarr201;c3r6s1%40amendibi;amendibi">
+  </picture>
+</a>
 
 
 <h2 align="left">$> ./hello_world</h2>
