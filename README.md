@@ -21,15 +21,15 @@
 
 <p align="left">
 Aupa! Me llamo Aimar. Soy administrador de sistemas y estudiante en el Cursus de 42.<br>
-Me apasionan los sistemas operativos, las redes, Git y Docker, además de la programación de bajo nivel y el desarrollo de scripts útiles. Dedico gran parte de mi tiempo a aprender continuamente y construir herramientas que resuelvan problemas reales.</p>
+Me apasionan los sistemas operativos, las redes, Git y Docker, además de la programación de bajo nivel y el desarrollo de herramientas útiles. Dedico gran parte de mi tiempo a aprender continuamente y construir herramientas que resuelvan problemas reales.</p>
 
 
 
 <h2 align="left">$> cat favourite_projects.txt</h2>
 
  - [sardinitasenelmar.com ⭐](https://github.com/Aimarr201/sardinitasenelmar.com)
- - [bastioning_script](https://github.com/Aimarr201/bastioning_script)
- - [42 push_swap](https://github.com/Aimarr201/Push_swap)
+ - [fclean](https://github.com/Aimarr201/fclean)
+ - [42 a-maze-ing](https://github.com/Aimarr201/42_a-maze-ing)
 
 
 
@@ -38,7 +38,9 @@ Me apasionan los sistemas operativos, las redes, Git y Docker, además de la pro
 | Proyecto | Descripción | Stack | Fecha |
 | :--- | :--- | :---: | :---: |
 | [sardinitasenelmar.com](https://github.com/Aimarr201/sardinitasenelmar.com) | Plataforma web desplegada en infraestructura self-hosted mediante Docker, con un stack blindado de Nginx con SSL dinámico, sincronización DNS automatizada y un flujo continuo de despliegues con tolerancia a fallos y rollbacks automáticos. | `Docker` `Bash` `HTML` `CSS` `JS` | 09-2026 |
-| [bastioning_script](https://github.com/Aimarr201/bastioning_script) | Script para bastionado y hardening de servidor. | `Bash` `Linux` | 03-2026 |
+| [bastioning_script](https://github.com/Aimarr201/bastioning_script) | Script para bastionado y hardening de servidor. | `Bash` | 03-2026 |
+| [fclean](https://github.com/Aimarr201/fclean) | Un script solucionar los problemas de espacio del home de 42. | `Bash` | 11-2026 |
+| [42 a-maze-ing](https://github.com/Aimarr201/42_a-maze-ing) | Generador de laberintos escrito en Python, con visualización interactiva en terminal. | `Python` | 10-2026 |
 | [42 push_swap](https://github.com/Aimarr201/Push_swap) | Algoritmo de ordenación con dos pilas y operaciones limitadas. | `C` | 06-2026 |
 | [42 get_next_line](https://github.com/Aimarr201/42_GNL) | Función que devuelve una línea completa desde un descriptor de archivo. | `C` | 05-2026 |
 | [42 ft_printf](https://github.com/Aimarr201/42_ft_printf) | Reimplementación personalizada de la función printf de la biblioteca estándar. | `C` | 04-2026 |
